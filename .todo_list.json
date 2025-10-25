@@ -1,0 +1,22 @@
+{
+  "todo": [
+    {
+      "id": 1,
+      "title": "Scan workspace for px occurrences",
+      "description": "Search project files for 'px' to find inline styles and CSS files that need conversion.",
+      "status": "in-progress"
+    },
+    {
+      "id": 2,
+      "title": "Convert px to rem",
+      "description": "Replace px values with rem equivalents (divide by 16) in views and CSS, update root font-size if needed.",
+      "status": "not-started"
+    },
+    {
+      "id": 3,
+      "title": "Verify and report",
+      "description": "Run a post-change search to ensure no unintended px remain and report files changed.",
+      "status": "not-started"
+    }
+  ]
+}
